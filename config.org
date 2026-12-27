@@ -1,11 +1,11 @@
-#+TITLE: Darkstar
-#+AUTHOR: Chris Maiorana
-#+SUBTITLE: A simple configuration for Emacs.
+#+TITLE: Morningstar
+#+AUTHOR: wsmarshall after Chris Maiorana ("Cryptstopher")
+#+SUBTITLE: A custom configuration for Emacs.
 #+PROPERTY: header-args :tangle "~/.emacs"
 
 * How to use this file
 
-Welcome to your first Emacs configuration.  Or, maybe it's not your first, but we will pretend that it is, because this is a good starting point.  "Darkstar" is a minimalist configuration for Emacs that you can expand upon as needed, or use as is.  It's called "Darkstar" because that's a cool name.
+Welcome to a custom Emacs configuration. "Morningstar" is a minimalist configuration for Emacs that you can expand upon as needed, or use as is.  It's called "Morningstar" because that's a cool name.
 
 To run this file, or "install" it, you just need to hit ~C-c C-v t~ to "tangle" the Emacs lisp contents to the ~~/.emacs~ file in your home directory.  This will be your "init" file.  That's right.
 
