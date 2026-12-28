@@ -91,10 +91,10 @@ Here I get a little opinionated, just for fun. These are a few aesthetic choices
   (tool-bar-mode -1)
 
   ;; Disable the scroll bar
-;  (scroll-bar-mode -1)
+  (scroll-bar-mode -1)
 
   ;; Maximize the frame on startup
- ; (toggle-frame-maximized)
+  (toggle-frame-maximized)
 
   ;show line numbers 
   (global-display-line-numbers-mode)
@@ -106,6 +106,34 @@ Here I get a little opinionated, just for fun. These are a few aesthetic choices
 
   ;; show cursor position within line
   (column-number-mode 1)
+
+  ;restore window config from last session
+  (desktop-save-mode 1)
+  (custom-set-variables
+  ;; custom-set-variables was added by Custom.
+  ;; If you edit it by hand, you could mess it up, so be careful.
+  ;; Your init file should contain only one such instance.
+  ;; If there is more than one, they won't work right.
+  '(custom-enabled-themes '(wheatgrass)))
+  (custom-set-faces
+  ;; custom-set-faces was added by Custom.
+  ;; If you edit it by hand, you could mess it up, so be careful.
+  ;; Your init file should contain only one such instance.
+  ;; If there is more than one, they won't work right.
+  )
+
+  ;set y/n for answers to prompts instead of 'yes'/'no'
+  (setq use-short-answers t)
+
+  ;no more queries about killing a buffer with a live process:
+  (setq kill-buffer-query-functions
+    (remq 'process-kill-buffer-query-function
+           kill-buffer-query-functions))
+
+  ;no more annoying confirmation about a non-existent file or buffer when C-x C-f or C-x b
+  (setq confirm-nonexistent-file-or-buffer nil)
+
+
 
 #+end_src
 
