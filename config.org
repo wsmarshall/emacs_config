@@ -110,10 +110,14 @@ Here I get a little opinionated, just for fun. These are a few aesthetic choices
     (setq-default tab-width 4)
     (setq-default indent-line-function 'insert-tab)
 
+    ;set ORG mode to indent instead of multiple stars
+    ;for nested headers
+    (setq-default org-indent-mode t)
+  
     ;set indent for org mode to 4 characters
     ;vs default 2
     (setq-default org-indent-indentation-per-level 4)
-  
+
     ;; show cursor position within line
     (column-number-mode 1)
 
