@@ -108,8 +108,12 @@ Here I get a little opinionated, just for fun. These are a few aesthetic choices
     ;TAB inserts 4 spaces
     (setq-default indent-tabs-mode nil)
     (setq-default tab-width 4)
-    (setq indent-line-function 'insert-tab)
+    (setq-default indent-line-function 'insert-tab)
 
+    ;set indent for org mode to 4 characters
+    ;vs default 2
+    (setq-default org-indent-indentation-per-level 4)
+  
     ;; show cursor position within line
     (column-number-mode 1)
 
