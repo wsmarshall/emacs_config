@@ -79,7 +79,7 @@ Here I get a little opinionated, just for fun. These are a few aesthetic choices
     make-backup-files nil
 
     ;; Set the frame title format with a plant shoot (herb) emoji
-    frame-title-format (list "🌿 %b")
+    frame-title-format (list "🌿 %b 🌴")
 
     ;; Set Dired listing switches for more minimalist output
     dired-listing-switches "-laghov --group-directories-first")
